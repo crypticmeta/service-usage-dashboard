@@ -15,3 +15,4 @@ test/
 test-results/
 coverage/
 node_modules/
+checks/

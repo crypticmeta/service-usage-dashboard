@@ -136,6 +136,8 @@ export function drawCharts(service, dates) {
     };
     graph.onpointerdown = e => {
       if (!e.isPrimary || e.button !== 0) return;
+      // Suppress the follow-up mouse press that would blur the slider after a tap.
+      e.preventDefault();
       slider.focus({ preventScroll: true });
       graph.setPointerCapture(e.pointerId);
       point(e);

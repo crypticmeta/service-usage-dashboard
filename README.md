@@ -57,6 +57,8 @@ node --test
 
 The tests use generated records and temporary files. They check data handling, ranking, date and search filters, chart coordinates, API responses, error recovery and separation of the hosted demo from local files.
 
+For an optional browser check, run `node checks/touch.js` with Playwright and its Chromium browser installed. It starts a temporary demo server and checks both visible tooltips after every tap across four viewport widths. The app and standard tests have no package dependencies.
+
 ## What I would change with more time
 
 I’d spend the next pass on UI cleanup, especially the spacing of the mobile comparison table and how the filters and chart labels fit together on smaller screens.
