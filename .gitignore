@@ -1,0 +1,23 @@
+# Private snapshots, local notes and working files
+/data/
+*.csv
+*.jsonl
+*.ndjson
+*.json
+!package.json
+!package-lock.json
+!vercel.json
+.env*
+*.log
+*.png
+*.zip
+.impeccable/
+.vercel/
+node_modules/
+coverage/
+test-results/
+playwright-report/
+.DS_Store
+/PRODUCT.md
+/DESIGN.md
+/design-system/

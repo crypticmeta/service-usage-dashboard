@@ -1,0 +1,17 @@
+data/
+.env*
+.impeccable/
+.vercel/
+design-system/
+*.md
+*.png
+*.zip
+*.csv
+*.jsonl
+*.ndjson
+*.log
+server.js
+test/
+test-results/
+coverage/
+node_modules/
